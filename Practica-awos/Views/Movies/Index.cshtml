@@ -1,0 +1,18 @@
+﻿@using MovieApiWebPractice.Models
+@model List<Movie>
+
+<h2> Peliculas populares </h2>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px;">
+    @foreach (var movie in Model)
+    {
+        <div style="width:200px; border:1px solid #ccc; padding:10px; border-radius:px;">
+            <img src="https://image.tmdb.org/t/p/w200@(@movie.Poster_Path)" alt="@movie.Title" style="width:100%; border-radius:5px;" />
+            <h4>@movie.Title</h4>
+            <p><small>@movie.Release_Date</small></p>
+            <p>@movie.Overview</p>
+        
+      }
+        </div>
+}    
+</div>
